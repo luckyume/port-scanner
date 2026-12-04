@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual env & secrets
+venv/
+.venv/
+.env
+
+# OS
+.DS_Store
